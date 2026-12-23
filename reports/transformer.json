@@ -1,0 +1,55 @@
+{
+  "model": "distilbert/distilbert-base-multilingual-cased",
+  "epochs": 3,
+  "train_rows": 5853,
+  "smoke_test": false,
+  "train_seconds": 2606,
+  "latency_ms_per_message": 35.1,
+  "device": "cpu",
+  "transformer": {
+    "threshold": 0.9928866624832153,
+    "precision": 0.922566371681416,
+    "recall": 0.9413092550790068,
+    "f1": 0.9318435754189943,
+    "fpr": 0.036344755970924195,
+    "recall_at_1pct_fpr": 0.8510158013544018,
+    "average_precision": 0.9798478203999955,
+    "accuracy": 0.9566145092460882,
+    "confusion": {
+      "tp": 417,
+      "fp": 35,
+      "fn": 26,
+      "tn": 928
+    },
+    "slices": {
+      "recall_india_scams": 0.9668874172185431,
+      "recall_uk_spam": 0.8865248226950354,
+      "fpr_everyday_chat": 0.004667444574095682,
+      "fpr_india_service_sms": 0.29245283018867924
+    },
+    "probe_flagged": 0.4423076923076923
+  },
+  "baseline": {
+    "threshold": 0.55,
+    "precision": 0.9249448123620309,
+    "recall": 0.945823927765237,
+    "f1": 0.9352678571428571,
+    "fpr": 0.035306334371754934,
+    "recall_at_1pct_fpr": 0.8690744920993227,
+    "average_precision": 0.983317944639506,
+    "accuracy": 0.9587482219061166,
+    "confusion": {
+      "tp": 419,
+      "fp": 34,
+      "fn": 24,
+      "tn": 929
+    },
+    "slices": {
+      "recall_india_scams": 0.9668874172185431,
+      "recall_uk_spam": 0.900709219858156,
+      "fpr_everyday_chat": 0.004667444574095682,
+      "fpr_india_service_sms": 0.2830188679245283
+    }
+  },
+  "keep_transformer": false
+}

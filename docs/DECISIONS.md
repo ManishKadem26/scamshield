@@ -41,3 +41,8 @@ libraries. There is no unexplained binary in git, and pickle files are only load
 called SAFE: the training data predates that scam, so the model outvoted the rule. I added a digital
 arrest rule and minimum scores for five scam types the data barely covers. The test scores did not
 change, because the test set has no such messages. Unit tests cover them instead.
+
+**Why not a transformer?** I tested multilingual DistilBERT on the same data. Recall at 1% FPR was
+85.1%, against 86.9% for the baseline, and it flagged slightly more genuine Indian messages. That
+failed the rule I had set in advance, so I kept the simpler model. Both models make the same kind of
+mistake, which suggests the limit is the data, not the model.

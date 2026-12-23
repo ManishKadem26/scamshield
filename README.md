@@ -93,10 +93,18 @@ Every mistake is saved in [false_positives.csv](reports/false_positives.csv) and
 
 ### Transformer comparison
 
-**Not run yet, so no result is claimed.** `scripts/train_transformer.py` compares multilingual
-DistilBERT or MuRIL with the baseline on the same data. Run it from **Actions → Transformer experiment**.
-It replaces the baseline only if recall at 1% FPR rises by at least 2 points without flagging more
-genuine Indian messages.
+**Decision: keep the baseline.** The rule was fixed before the run: switch only if recall at 1% FPR rises
+by at least 2 points without flagging more genuine Indian messages. DistilBERT did not meet it.
+
+| Model | Precision | Recall | Recall at 1% FPR | False-positive rate | Genuine Indian SMS flagged | Bank-alert probe flagged |
+|---|---|---|---|---|---|---|
+| TF-IDF + LR (kept) | 92.5% | 94.6% | 86.9% | 3.5% | 28.3% | 40.4% |
+| DistilBERT multilingual | 92.3% | 94.1% | 85.1% | 3.6% | 29.2% | 44.2% |
+
+It also took 43 minutes to train on a GitHub CPU, against a few seconds, and needs
+35 ms per message there. Caveats: this is one run with one random seed, and DistilBERT trained on
+5,853 of the 7,696 training messages because the rest set its threshold. MuRIL was not tested.
+Full output: [transformer.json](reports/transformer.json). Reproduce it from **Actions → Transformer experiment**.
 
 ## Run it
 

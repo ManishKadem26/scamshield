@@ -28,9 +28,10 @@ the Indian test messages with AI help and dropped the unclear ones. *(Say how ma
 lookalike letters, then edit distance, then brand names on domains the brand doesn't own. Short names
 like "jio" get no edit distance, to avoid false matches. (`domains.py`)
 
-**9. Why logistic regression and not a transformer?** It trains in seconds, runs in milliseconds and is
-easy to inspect. I wrote the comparison and fixed the rule for switching in advance: at least 2 points
-more recall at 1% FPR, without more false alarms. *(Update after you run the experiment.)*
+**9. Why logistic regression and not a transformer?** I tested both. Multilingual DistilBERT reached
+85.1% recall at 1% FPR, against 86.9%. I had decided in advance to switch only for a gain of 2 points
+without more false alarms, so I kept the model that is faster and easier to explain. It was one run, and
+I didn't test MuRIL.
 
 **10. How do you protect privacy?** I store a keyed hash and the verdict, never the text. Donating a
 message is a separate two-tap choice, and numbers are masked first. A test checks the text isn't in the database.
