@@ -8,6 +8,7 @@ Decisions that matter:
 * Near-duplicates are clustered and a whole cluster goes to ONE side of the split.
   Scam campaigns resend one template with small edits. A plain random split would
   put copies of the same template in train and test and inflate every score.
+* Label corrections come from data/annotations.csv; rows marked "unclear" are dropped.
 * The split is sticky: a message already in test.csv never moves to train.
 """
 
@@ -91,6 +92,13 @@ def load_imc():
                 and 25 <= len(text) <= 1000
             ):
                 yield text, 1, "imc25_india"
+
+
+def load_annotations() -> dict[str, str]:
+    """Label corrections. The IMC'25 texts are public REPORTS, and people also reported real
+    bank and telecom messages, so its labels cannot be taken at face value. See data/README.md."""
+    with (ROOT / "data/annotations.csv").open(encoding="utf-8", newline="") as f:
+        return {r["id"]: r["label"] for r in csv.DictReader(f)}
 
 
 def load_labelled():
@@ -187,16 +195,25 @@ def main() -> None:
     groups = defaultdict(list)
     for r, g in zip(rows, cluster([r["key"] for r in rows]), strict=True):
         groups[g].append(r)
+    notes = load_annotations()
+    dropped = Counter()
     train, test = [], []
     for members in groups.values():
         gid = min(m["id"] for m in members)
         in_test = any(m["id"] in old_test for m in members)
         if not in_test and not any(m["id"] in old_train for m in members):
             in_test = int(gid, 16) % 100 < TEST_PERCENT
+        side = test if in_test else train
         for m in members:
             m["group"] = gid
             m.pop("key")
-        (test if in_test else train).extend(members)
+            note = notes.get(m["id"])
+            if note == "unclear":
+                dropped["test" if in_test else "train"] += 1
+                continue
+            if note:
+                m["label"] = int(note == "scam")
+            side.append(m)
 
     probe = {}
     for text, label, source in load_probe():
@@ -214,6 +231,7 @@ def main() -> None:
         "largest_group": max(map(len, groups.values())),
         "train": dict(Counter(f"{r['source']}/{r['label']}" for r in train)),
         "test": dict(Counter(f"{r['source']}/{r['label']}" for r in test)),
+        "unclear_dropped": dict(dropped),
         "probe_genuine_bank": len(probe),
     }
     (OUT / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")

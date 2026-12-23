@@ -11,12 +11,18 @@
   "train": {
     "uci/0": 3643,
     "uci/1": 458,
-    "imc25_india/1": 3662
+    "imc25_india/1": 3380,
+    "imc25_india/0": 215
   },
   "test": {
     "uci/0": 857,
     "uci/1": 141,
-    "imc25_india/1": 524
+    "imc25_india/1": 302,
+    "imc25_india/0": 106
+  },
+  "unclear_dropped": {
+    "train": 67,
+    "test": 116
   },
   "probe_genuine_bank": 52
 }
