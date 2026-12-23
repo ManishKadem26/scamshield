@@ -1,0 +1,29 @@
+services:
+  api:
+    build: .
+    image: scamshield
+    env_file: .env
+    environment: &paths
+      SCAMSHIELD_DB_PATH: /data/scamshield.db
+      SCAMSHIELD_MODEL_PATH: models/baseline.joblib
+    # Reachable only from this machine. Put a TLS reverse proxy in front to expose it.
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: [data:/data]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8000/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 15s
+
+  bot:
+    image: scamshield
+    depends_on: [api]
+    env_file: .env
+    environment: *paths
+    command: ["python", "-m", "scamshield.bot"]
+    volumes: [data:/data]
+    restart: unless-stopped
+
+volumes:
+  data:
