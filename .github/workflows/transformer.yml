@@ -1,0 +1,41 @@
+# Manual experiment: fine-tune a transformer and compare it with the baseline.
+# Start it from the Actions tab. The result is in the run summary and the artifact.
+name: Transformer experiment
+
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Hugging Face model id
+        default: distilbert/distilbert-base-multilingual-cased
+        type: choice
+        options:
+          - distilbert/distilbert-base-multilingual-cased
+          - google/muril-base-cased
+
+permissions:
+  contents: read
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.lock transformers
+          pip install --no-deps -e .
+      - run: python scripts/train.py
+      - run: python scripts/train_transformer.py --model "$MODEL"
+        env:
+          MODEL: ${{ inputs.model }}
+      - run: |
+          { echo '```json'; cat reports/transformer.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: transformer-report
+          path: reports/transformer.json
