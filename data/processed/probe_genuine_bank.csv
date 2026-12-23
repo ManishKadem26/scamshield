@@ -1,0 +1,104 @@
+id,text,label,source,group
+09c5a466a7663fc3,"IMPS INR 10,000.00
+sent from HDFC Bank A/c XX1001 on 10-09-26
+To A/c xxxxxxxxxx1007
+Ref-100000001037
+Not you?Call 18001234567/SMS BLOCK OB to 7308080808",0,probe_genuine_bank,09c5a466a7663fc3
+13e2e68b0285c332,"Your A/C XXXXX100002 has Avl Bal Rs 20,407.29 as on 03/12/25.-SBI",0,probe_genuine_bank,13e2e68b0285c332
+16e2ccdfe510a8cb,Dear UPI user A/C X1001 debited by 305.0 on date 08Oct25 trf to AAHARA CAFE Refno 100000000001 If not u? call-18001234567 for other services-9223766666-SBI,0,probe_genuine_bank,16e2ccdfe510a8cb
+1de4de74c6a7645d,"Credit Alert!
+Rs.1,150.00 credited to HDFC Bank A/c XX1001 on 04-10-25 from VPA payee2@axl (UPI 100000000003)",0,probe_genuine_bank,1de4de74c6a7645d
+1fce35da61b69f86,Your UPI-Mandate is successfully cancelled towards EXAMPLE MUSIC LLP for 139.00 from A/c No.XXXXXX1001. UMN:payee1@ibl -SBI,0,probe_genuine_bank,1fce35da61b69f86
+22edd2c0f7ef789e,"EXAMPLE FD JOURNEY has requested Rs10000 frm u on a UPI app. Once approved, money will be debited frm ur a/c -SBI",0,probe_genuine_bank,22edd2c0f7ef789e
+24a7695ff34394bf,"Dear Customer, Your a/c no. XXXXXXXX4338 is credited by Rs.2.00 on 17-04-26 by a/c linked to mobile 1XXXXXX111-EXAMPLE RIDES (IMPS Ref# 100000000010)-SBI",0,probe_genuine_bank,24a7695ff34394bf
+2916001547fe3bc7,"Dear customer, Rs.7500 Zype loan was successfully transferred to your registered bank account ending 1001 - Zype",0,probe_genuine_bank,2916001547fe3bc7
+2928f74ad6e94ec0,EXAMPLE STORE GROCERY refund of Rs 202.00 credited to ICICI Bank Card XX1005 on 17-MAY-26.,0,probe_genuine_bank,2928f74ad6e94ec0
+2de5b19be540ff68,Your Pay Later bill of Rs 1338 will be debited on 5th of this month from registered bank a/c. View Bill https://example.invalid/c,0,probe_genuine_bank,2de5b19be540ff68
+31892f65496b80fe,Withdrawn Rs.800 From HDFC Bank Card x1002 At EXAMPLE ATM NAGAR On 2025-10-24:21:06:54 Bal Rs.40043.08 Not You? Call 18001234567/SMS BLOCK DC 3271 to 7308080808,0,probe_genuine_bank,31892f65496b80fe
+3312f81b7d63c889,"Update from CRED wallet: Rs.208.00 has been successfully credited to your CRED wallet. Your updated CRED wallet balance is Rs.243.00. For any queries or support, call 080-10000000.",0,probe_genuine_bank,3312f81b7d63c889
+3636124d117b8f49,"SIP Txn Successful!
+Your Monthly SIP for Rs.1000.0 placed on 23/05/2026 in MF EXAMPLE FOCUSED FUND.
+For details login to HDFC Bank SmartWealth.",0,probe_genuine_bank,3636124d117b8f49
+3726f04d972e4464,PhonePe UPI Circle payment request: 1948 has requested a payment of Rs.263 to EXAMPLE PIZZA. Click to approve https://example.invalid/f,0,probe_genuine_bank,3726f04d972e4464
+3c10b3482bc7ad32,"Dear SBI User, your A/c X1003-credited by Rs.90 on 28Apr26 transfer from HILLSIDE DINER Ref No 100000000011 -SBI",0,probe_genuine_bank,3c10b3482bc7ad32
+3cf727412797fb54,"E-Mandate!
+Rs.941.00 will be deducted on 04/07/26, 00:00:00
+For EXAMPLE FINANCIAL SERVICES mandate
+UMN payee1@axl
+Maintain Balance
+-HDFC Bank",0,probe_genuine_bank,3cf727412797fb54
+3e897e06e0f8ae59,"EXAMPLE STORE LIMITED has requested money from you on CRED.
+
+On approving the request, Rs.49 will be debited from your account
+
+Click here to approve: https://example.invalid/e",0,probe_genuine_bank,3e897e06e0f8ae59
+3f1771749c88272d,123456 is the OTP for your SBI transaction. Never share it with anyone.-SBI,0,probe_genuine_bank,3f1771749c88272d
+43d229fc80a9db63,"Dear customer, your Zype loan statement has been generated. Due Date: 05/10/2026 Due Amount: Rs.941. Open the app to pay.",0,probe_genuine_bank,43d229fc80a9db63
+4705d7ce432f49a3,"Payment of Rs 4,535.00 has been received on your ICICI Bank Credit Card XX1005 through Bharat Bill Payment System on 23-MAR-26.",0,probe_genuine_bank,4705d7ce432f49a3
+4a112cfbaedca632,Dear UPI user A/C X1001 debited by 3000.00 on date 11Feb26 trf to DAILY FRESH MART Refno 100000000007 If not u? call-18001234567 for other services-9223766666-SBI,0,probe_genuine_bank,4a112cfbaedca632
+4c17a9bc86d01a36,Important update on your Wallet. There will be changes in Wallet usage of Rs.500 coming into effect after 45 days.,0,probe_genuine_bank,4c17a9bc86d01a36
+58c18c9ea5dc82a1,"ICICI Bank Credit Card XX1005 Statement is sent to yo************me@example.com. Total of Rs 5,227.02 or minimum of Rs 270.00 is due by 30-MAR-26.",0,probe_genuine_bank,58c18c9ea5dc82a1
+5a971acdcdea91cf,"USD 5.90 spent using ICICI Bank Card XX1005 on 28-Apr-26 on EXAMPLE SAAS. Avl Limit: INR 86,950.10. If not you, call 1800 2662/SMS BLOCK 6009 to 9215676766.",0,probe_genuine_bank,5a971acdcdea91cf
+5eb29b7e00074adf,"UPI Transaction Declined for your HDFC Bank
+account ending 1001 for security reasons.For
+assistance, Call 18001234567",0,probe_genuine_bank,5eb29b7e00074adf
+630e513c63cf9174,"Sent Rs.1,250.50
+From HDFC Bank A/C *1001
+To payee1@okhdfcbank
+On 03/10/25
+Ref 100000000002
+Not You?
+Call 18001234567/SMS BLOCK UPI to 7308080808",0,probe_genuine_bank,630e513c63cf9174
+6426cedb7799a1a5,"INR 2,995.00 spent using ICICI Bank Card XX1005 on 19-Feb-26 on EXAMPLE STORE E. Avl Limit: INR 87,005.00. If not you, call 1800 2662/SMS BLOCK 6009 to 9215676766.",0,probe_genuine_bank,6426cedb7799a1a5
+76fab1741ad07dcc,"Sent Rs.99.00
+From HDFC Bank A/C *1001
+To INDIGO SALON
+On 02/10/25
+Ref 100000000099
+Not You?
+Call 18001234567/SMS BLOCK UPI to 7308080808",0,probe_genuine_bank,76fab1741ad07dcc
+7842670cbb12d488,"Received!
+INR 5,000.00 in HDFC Bank A/c xx1001
+On 17-10-25
+For IMPS -EXAMPLE PAYMENTS LTD- 100000000034
+Avl bal INR 45,549.08",0,probe_genuine_bank,7842670cbb12d488
+7b987043b020ec5a,"Rs.2500
+credited to your PayZapp Wallet
+On 08-10-2025 13:37:18
+Bal:Rs.2500
+Not you? Report:https://example.invalid/y -HDFC Bank",0,probe_genuine_bank,7b987043b020ec5a
+847bb9cf8b487d84,"Rs.60 debited from your PayZapp Wallet on 08-10-2025 13:37:29
+Bal: Rs.2440
+Not you?  Report:
+https://example.invalid/x or SMS BLOCKPZW to 5676712",0,probe_genuine_bank,847bb9cf8b487d84
+84fedec713569548,123456 is your OTP for HDFC Bank NetBanking. Do not share it with anyone.,0,probe_genuine_bank,84fedec713569548
+8d8d4ca8018c1cf9,"Update! INR 50,000.00 deposited in HDFC Bank A/c XX1001 on 02-SEP-26 for NEFT Cr-EXBK0001234-EXAMPLE PAYROLL SERVICES-Account Holder-EXBK0000000000001.Avl bal INR 99,999.99. Cheque deposits in A/C are subject to clearing.",0,probe_genuine_bank,8d8d4ca8018c1cf9
+9a157d816f0fb59e,Your EXAMPLE POWER URBAN (1000000001) bill of Rs 3448.00 is generated. Pay now on PayZapp. https://example.invalid/z,0,probe_genuine_bank,9a157d816f0fb59e
+9b8a7e76e504ba2b,"Dear customer, your Zype EMI of Rs.941 is due on 05 July 2026 - Zype",0,probe_genuine_bank,9b8a7e76e504ba2b
+a16095cc14184988,"Your UPI-Mandate for Rs 119.00 is successfully created towards EXAMPLE MEDIA SERVICES from A/c No: **1001. UMN:payee1@pthdfc. If not you, kindly report on 18001234567.",0,probe_genuine_bank,a16095cc14184988
+a2931c90c734bc78,"You've paid Rs.3 via PhonePe gift card to EXAMPLE HOSIERY on May 9, 2026 at 7:06:36 PM. Not you? Call us on 022-10000002. Remaining balance Rs.0.",0,probe_genuine_bank,a2931c90c734bc78
+ab80457214463a41,"You made a Smart Move!
+Your Monthly SIP request is registered on HDFC Bank SmartWealth!
+SIP: Rs. 1000.0
+In MF: EXAMPLE FLEXI CAP FUND
+From 23/05/2026 to 23/04/2056",0,probe_genuine_bank,ab80457214463a41
+aff7f3fcb8996ef1,"UPDATE: INR 12,990.00 debited from HDFC Bank XX1001 on 18-DEC-25. Info: EXAMPLEAMC/1000000000000221-XXXXXXXXXX8730. Avl bal:INR 99,999.99",0,probe_genuine_bank,aff7f3fcb8996ef1
+b3f5e7583c2005a6,"Dear Customer, your transaction of Rs.3,587.00 on ICICI Bank Credit Card XX1001 at FITNESS STUDIO dated 08-Aug-26 at 19:31:50 PM has been reversed. A credit will reflect shortly.",0,probe_genuine_bank,b3f5e7583c2005a6
+b651a9e4e5f2a887,Spent Rs.2049 On HDFC Bank Card 1003 At BLUE LEAF STORES On 2025-11-11:11:04:40.Not You? To Block+Reissue Call 18001234567/SMS BLOCK CC 8515 to 7308080808,0,probe_genuine_bank,b651a9e4e5f2a887
+bf47f65b6d0e2ecc,Complete your EMI payment of Rs.941 before your due date to avoid overdue interest and late payment penalty charges. Pay Now: https://example.invalid/d - Zype,0,probe_genuine_bank,bf47f65b6d0e2ecc
+c1e6e0610de32fc3,"Service Update Customer, We have received your repayment towards your Pay Later a/c on 5th March. You got a Personal loan upto Rs 4,00,000. Click to know more https://example.invalid/b",0,probe_genuine_bank,c1e6e0610de32fc3
+ce529736fa9e2a31,"Rs 16,275.00 spent on ICICI Bank Card XX1005 on 15-Aug-26 at GREEN CART Avl Lmt: Rs 53,789.23. To block, call 18002662.",0,probe_genuine_bank,ce529736fa9e2a31
+d4d8298793dba56d,HDFC Bank:Rs. 14000.00 debited from a/c *1001 on 01/02/26 to a/c **1004 (UPI Ref No. 100000000369). Not you? Call on 18001234567,0,probe_genuine_bank,d4d8298793dba56d
+d50eb40213242713,"Your A/C XXXXX100002 has credit for UPI/REVERSAL/100000000005/0112 of Rs 2.00 on 03/12/25. Avl Bal Rs 20,407.29.-SBI",0,probe_genuine_bank,d50eb40213242713
+e24ca81ccad3711c,Thank you for availing Pay Later credit of Rs274.0. For more info click https://example.invalid/a,0,probe_genuine_bank,e24ca81ccad3711c
+e4fdc7242f6d06d4,"Dear customer, your Zype loan EMI of Rs.941 will be auto-debited from your bank account on 5th July 2026. Maintain sufficient balance - Zype",0,probe_genuine_bank,e4fdc7242f6d06d4
+eb62f02139a085d9,"Sent Rs.750.00
+From HDFC Bank A/C *1001
+To AAHARA CAFE
+On 02/10/25
+Ref 100000000001
+Not You?
+Call 18001234567/SMS BLOCK UPI to 7308080808",0,probe_genuine_bank,eb62f02139a085d9
+eccf17fdf259a8f8,Spent Rs.2 From DAILY FRESH MART On 2025-12-16:09:40:54 Bal Rs.95853.26 Not You? Call 18001234567/SMS BLOCK DC 3271 to 7308080808,0,probe_genuine_bank,eccf17fdf259a8f8
+ed8bdbda06e601fb,"Your A/C XXXXX100002 Credited INR 31,700.00 on 28/01/26 -Deposited by Cash by SELF. Avl Bal INR 34,302.79-SBI",0,probe_genuine_bank,ed8bdbda06e601fb
+f7e6de9e3bc58499,"We have activated Standing Instruction on ICICI Bank Credit Card 1005. Merchant: Example Saas, Maximum Amount: USD 150.00, Frequency: As Presented, Start Date: 28/04/2026, End Date: 28/04/2046, Mandate ID: ABCD1234.",0,probe_genuine_bank,f7e6de9e3bc58499

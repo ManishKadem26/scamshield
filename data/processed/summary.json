@@ -1,0 +1,22 @@
+{
+  "raw": {
+    "uci/genuine": 4827,
+    "uci/scam": 747,
+    "imc25_india/scam": 8068
+  },
+  "after_exact_dedup": 9285,
+  "label_conflicts_dropped": 0,
+  "near_duplicate_groups": 6455,
+  "largest_group": 1305,
+  "train": {
+    "uci/0": 3643,
+    "uci/1": 458,
+    "imc25_india/1": 3662
+  },
+  "test": {
+    "uci/0": 857,
+    "uci/1": 141,
+    "imc25_india/1": 524
+  },
+  "probe_genuine_bank": 52
+}
