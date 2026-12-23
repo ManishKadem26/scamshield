@@ -106,8 +106,13 @@ DEBT_PRESSURE = _any(
 CARD_DETAILS = _any(
     r"\b(?:need|send|share|give|provide|bhej\w*)\b.{0,25}\b(?:atm|debit|credit) card (?:details|number|photo)\b"
 )
+# Not a real legal procedure: police and courts never arrest anyone over a video call.
+DIGITAL_ARREST = _any(
+    r"\bdigital(?:ly)? arrest\w*", r"डिजिटल अरेस्ट",
+    r"\b(?:cbi|police|customs|narcotics|ed|trai)\b.{0,80}\b(?:stay|remain|join|come) on (?:the |a )?(?:video )?call\b",
+)  # fmt: skip
 LEGAL_THREAT = _any(
-    r"\b(?:legal (?:action|notice|case)|digital arrest|arrest warrant|(?:will|to) be arrested|litigation"
+    r"\b(?:legal (?:action|notice|case)|arrest warrant|face arrest|(?:will|to) be arrested|litigation"
     r"|court (?:case|notice|summons)|police (?:case|complaint)|cbi|money laundering)\b",
     r"\b(?:fir|warrant)\b.{0,40}\b(?:against you|filed|issued|registered)\b",
     r"(?:गिरफ्तार|कानूनी कार्रवाई|वारंट)",
@@ -258,6 +263,9 @@ def check(text: str) -> list[Hit]:
     if DEBT_PRESSURE.search(t):
         add("debt_pressure", 0.4, "It pressures you about a loan. Fake loan apps do this. "
             "Check with the lender directly.")  # fmt: skip
+    if DIGITAL_ARREST.search(t):
+        add("digital_arrest", 0.85, "It threatens a “digital arrest”. No such thing exists in Indian law. "
+            "Real police never arrest anyone or ask for money over a call.")  # fmt: skip
     if LEGAL_THREAT.search(t):
         add("legal_threat", 0.4, "It uses police, court or arrest threats to scare you.")
     if INVESTMENT.search(t):

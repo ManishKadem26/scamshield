@@ -3,8 +3,8 @@
 score = RULE_WEIGHT * rules + (1 - RULE_WEIGHT) * ml, then two adjustments:
 
 * Floors. "Decisive" rules (a lookalike domain, "enter PIN to receive money") set a minimum
-  score. The public training data masks real links, so the model cannot have learned these
-  and must not be able to vote them down.
+  score equal to their weight. The training data masks real links and predates some scams, so
+  the model cannot judge these and must not be able to vote them down.
 * Cap. Without any rule hit the score stays below LIKELY_SCAM, so the strongest verdict
   always comes with a reason the user can check.
 
@@ -23,14 +23,10 @@ SUSPICIOUS_AT = 0.45
 LIKELY_SCAM_AT = 0.65
 
 DECISIVE = frozenset(
-    {
-        "pin_to_receive",
-        "secret_request",
-        "lookalike_domain",
-        "brand_misuse",
-        "remote_app",
-        "ip_link",
-    }
+    # Evidence the training data hides or lacks
+    "pin_to_receive secret_request lookalike_domain brand_misuse remote_app ip_link "
+    # Scam types that barely appear in the training data, so the model cannot judge them
+    "digital_arrest investment tower_rent relative_emergency job_offer".split()
 )
 STRONG_RULES = 0.7  # several rules agreeing is at least SUSPICIOUS, whatever the model says
 

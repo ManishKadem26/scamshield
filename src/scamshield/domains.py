@@ -7,6 +7,7 @@ Checks run from most to least certain, and the first hit wins:
 4. brand_misuse the brand name appears in a domain the brand does not own
 """
 
+import contextlib
 import ipaddress
 import json
 import re
@@ -188,10 +189,8 @@ def host_of(url: str) -> str:
     labels = []
     for label in host.split("."):
         if label.startswith("xn--"):
-            try:
+            with contextlib.suppress(UnicodeError, ValueError):
                 label = label[4:].encode("ascii").decode("punycode")
-            except (UnicodeError, ValueError):
-                pass
         labels.append(label)
     return ".".join(labels)
 
