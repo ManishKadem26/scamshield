@@ -1,0 +1,38 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# app state: user data must never be committed
+*.db
+*.db-wal
+*.db-shm
+var/
+
+# data: raw downloads and un-reviewed personal messages stay local
+data/raw/*
+!data/raw/.gitkeep
+data/labelled/*
+!data/labelled/.gitkeep
+
+# trained models are rebuilt from data/processed
+models/
+
+.idea/
+.vscode/
+.DS_Store
