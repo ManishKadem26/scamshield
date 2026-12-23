@@ -1,0 +1,31 @@
+{
+  "_note": "Official domains for brands that scammers imitate. .bank.in, .fin.in, .gov.in and .nic.in are trusted as whole zones in domains.py. Add a brand here only after checking its own website.",
+  "brands": [
+    {"name": "State Bank of India", "keywords": ["sbi", "yono", "onlinesbi", "statebank"], "domains": ["sbi.co.in", "onlinesbi.sbi", "onlinesbi.com", "sbicard.com", "sbiyono.sbi", "bank.sbi"]},
+    {"name": "HDFC Bank", "keywords": ["hdfc", "hdfcbank", "payzapp"], "domains": ["hdfcbank.com", "hdfc.com", "hdfclife.com", "hdfcergo.com", "hdfcfund.com", "hdfcsec.com"]},
+    {"name": "ICICI Bank", "keywords": ["icici", "icicibank"], "domains": ["icicibank.com", "icicidirect.com", "icicilombard.com", "iciciprulife.com", "icicipruamc.com"]},
+    {"name": "Axis Bank", "keywords": ["axisbank"], "domains": ["axisbank.com", "axisbank.co.in"]},
+    {"name": "Kotak Mahindra Bank", "keywords": ["kotak", "kotakbank"], "domains": ["kotak.com", "kotakbank.com", "kotaksecurities.com", "kotaklife.com", "kotakmf.com"]},
+    {"name": "Punjab National Bank", "keywords": ["pnb", "pnbindia"], "domains": ["pnbindia.in", "netpnb.com", "pnbhousing.com"]},
+    {"name": "Bank of Baroda", "keywords": ["bankofbaroda", "bobworld"], "domains": ["bankofbaroda.in", "bankofbaroda.com", "bobibanking.com"]},
+    {"name": "Canara Bank", "keywords": ["canarabank"], "domains": ["canarabank.com", "canarabank.in"]},
+    {"name": "Union Bank of India", "keywords": ["unionbank", "unionbankofindia"], "domains": ["unionbankofindia.co.in", "unionbankofindia.com"]},
+    {"name": "IndusInd Bank", "keywords": ["indusind"], "domains": ["indusind.com"]},
+    {"name": "Yes Bank", "keywords": ["yesbank"], "domains": ["yesbank.in", "yesbank.com"]},
+    {"name": "IDFC FIRST Bank", "keywords": ["idfcfirst", "idfcbank"], "domains": ["idfcfirstbank.com", "idfcfirst.com"]},
+    {"name": "Paytm", "keywords": ["paytm"], "domains": ["paytm.com", "paytm.in", "paytmbank.com", "paytmmoney.com", "paytm.me"]},
+    {"name": "PhonePe", "keywords": ["phonepe"], "domains": ["phonepe.com", "phon.pe"]},
+    {"name": "Google Pay", "keywords": ["googlepay", "gpay"], "domains": ["google.com", "pay.google", "g.co"]},
+    {"name": "BHIM / NPCI", "keywords": ["npci", "bhimupi"], "domains": ["npci.org.in", "bhimupi.org.in"]},
+    {"name": "Amazon", "keywords": ["amazon"], "domains": ["amazon.in", "amazon.com", "amzn.in", "amzn.to", "amazonpay.in"]},
+    {"name": "Flipkart", "keywords": ["flipkart"], "domains": ["flipkart.com", "fkrt.it"]},
+    {"name": "Airtel", "keywords": ["airtel"], "domains": ["airtel.in", "airtel.com"]},
+    {"name": "Jio", "keywords": ["jio", "reliancejio"], "domains": ["jio.com", "jiomart.com"]},
+    {"name": "India Post", "keywords": ["indiapost"], "domains": ["indiapost.gov.in", "ippbonline.com"]},
+    {"name": "Income Tax Department", "keywords": ["incometax", "efiling"], "domains": ["incometax.gov.in"]},
+    {"name": "UIDAI / Aadhaar", "keywords": ["uidai", "aadhaar", "aadhar"], "domains": ["uidai.gov.in"]},
+    {"name": "FASTag / NHAI", "keywords": ["fastag"], "domains": ["ihmcl.co.in"]},
+    {"name": "LIC", "keywords": ["licindia"], "domains": ["licindia.in"]},
+    {"name": "WhatsApp", "keywords": ["whatsapp"], "domains": ["whatsapp.com", "wa.me"]}
+  ]
+}
