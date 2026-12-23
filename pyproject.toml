@@ -42,4 +42,8 @@ src = ["src", "scripts", "tests"]
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
 # RUF001-003 flag non-ASCII look-alike characters, which this project uses on purpose.
-ignore = ["E501", "RUF001", "RUF002", "RUF003", "B008"]
+ignore = ["E501", "SIM905", "RUF001", "RUF002", "RUF003", "B008"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["scamshield"]
+known-local-folder = ["conftest", "evaluate"]

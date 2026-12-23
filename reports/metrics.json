@@ -1,0 +1,123 @@
+{
+  "model": "tfidf-lr-827cfc2a",
+  "n": {
+    "test": 1406,
+    "test_scam": 443,
+    "probe": 52
+  },
+  "always_safe_accuracy": 0.6849217638691323,
+  "test": {
+    "rules": {
+      "threshold": 0.35,
+      "precision": 0.977859778597786,
+      "recall": 0.5981941309255079,
+      "f1": 0.7422969187675069,
+      "fpr": 0.006230529595015576,
+      "recall_at_1pct_fpr": 0.618510158013544,
+      "average_precision": 0.8268834568001592,
+      "accuracy": 0.8691322901849218,
+      "confusion": {
+        "tp": 265,
+        "fp": 6,
+        "fn": 178,
+        "tn": 957
+      },
+      "ci95": {
+        "recall": [
+          0.5112575075075075,
+          0.6692045506188175
+        ],
+        "fpr": [
+          0.0020512820512820513,
+          0.011399555577077246
+        ]
+      },
+      "slices": {
+        "recall_india_scams": 0.7947019867549668,
+        "recall_uk_spam": 0.1773049645390071,
+        "fpr_everyday_chat": 0.0,
+        "fpr_india_service_sms": 0.05660377358490566
+      }
+    },
+    "ml": {
+      "threshold": 0.55,
+      "precision": 0.9249448123620309,
+      "recall": 0.945823927765237,
+      "f1": 0.9352678571428571,
+      "fpr": 0.035306334371754934,
+      "recall_at_1pct_fpr": 0.8690744920993227,
+      "average_precision": 0.983317944639506,
+      "accuracy": 0.9587482219061166,
+      "confusion": {
+        "tp": 419,
+        "fp": 34,
+        "fn": 24,
+        "tn": 929
+      },
+      "ci95": {
+        "recall": [
+          0.9170726087445207,
+          0.9691415430748035
+        ],
+        "fpr": [
+          0.019719483701846365,
+          0.052
+        ]
+      },
+      "slices": {
+        "recall_india_scams": 0.9668874172185431,
+        "recall_uk_spam": 0.900709219858156,
+        "fpr_everyday_chat": 0.004667444574095682,
+        "fpr_india_service_sms": 0.2830188679245283
+      }
+    },
+    "combined": {
+      "threshold": 0.45,
+      "precision": 0.9348314606741573,
+      "recall": 0.9390519187358917,
+      "f1": 0.936936936936937,
+      "fpr": 0.030114226375908618,
+      "recall_at_1pct_fpr": 0.8600451467268623,
+      "average_precision": 0.9837481349139107,
+      "accuracy": 0.9601706970128022,
+      "confusion": {
+        "tp": 416,
+        "fp": 29,
+        "fn": 27,
+        "tn": 934
+      },
+      "ci95": {
+        "recall": [
+          0.9086201276021049,
+          0.9638837494401896
+        ],
+        "fpr": [
+          0.015607930472217089,
+          0.0454076627730066
+        ]
+      },
+      "slices": {
+        "recall_india_scams": 0.9635761589403974,
+        "recall_uk_spam": 0.8865248226950354,
+        "fpr_everyday_chat": 0.003500583430571762,
+        "fpr_india_service_sms": 0.24528301886792453
+      },
+      "likely_scam_only": {
+        "recall_india_scams": 0.8543046357615894,
+        "recall_uk_spam": 0.5035460992907801,
+        "fpr_everyday_chat": 0.0,
+        "fpr_india_service_sms": 0.03773584905660377
+      }
+    }
+  },
+  "probe": {
+    "rules": 0.07692307692307693,
+    "ml": 0.40384615384615385,
+    "combined": 0.3269230769230769,
+    "combined_likely_scam": 0.019230769230769232
+  },
+  "errors": {
+    "false_positives": 29,
+    "false_negatives": 27
+  }
+}
